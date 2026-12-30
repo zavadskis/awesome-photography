@@ -111,6 +111,7 @@ Free and open-source tools first, then commercial.
 - [ImageMagick](https://imagemagick.org/) - Command-line suite for batch converting, resizing and watermarking.
 - [vkdt](https://github.com/hanatos/vkdt) - Experimental GPU-accelerated RAW workflow by a darktable developer.
 - [PIXLS.US](https://pixls.us/) - Community and tutorials for free and open-source photography software.
+- [LobbyClip photo layout](https://www.lobbyclip.com/#studio) - Combine two photos into a free browser-local branded PNG layout; proprietary utility, separate AI video service is paid.
 
 ### Commercial
 
